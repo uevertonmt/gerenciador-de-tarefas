@@ -1,7 +1,7 @@
 import { useState } from "react";
 //importar o input do shadcn
 
-import Input from "./input";
+import Input from "./Input";
 
 function AddTasks(props) {
   const [title, setTitle] = useState("");
